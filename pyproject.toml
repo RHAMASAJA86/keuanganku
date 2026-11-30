@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keuanganku"
+version = "1.0.0"
+description = "Pencatat pemasukan dan pengeluaran harian dengan laporan bulanan, berbasis terminal."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["keuangan", "finance", "cli", "pencatat", "budget"]
+
+[project.scripts]
+keuanganku = "keuanganku.cli:main"
+
+[tool.setuptools]
+packages = ["keuanganku"]
